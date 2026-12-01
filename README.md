@@ -1,2 +1,0 @@
-# GenAI-Project
-Generative AI
